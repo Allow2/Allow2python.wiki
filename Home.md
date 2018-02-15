@@ -1,1 +1,1 @@
-see [https://allow2.github.com](https://allow2.github.com)
+see [https://allow2.github.io](https://allow2.github.io)
